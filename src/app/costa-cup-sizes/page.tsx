@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/flat-white.webp" alt="Costa menus — flat white in its single smaller cup size" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Size examples we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-cup-sizes" />
+          ))}
+        </div>
+
         <h2>Costa cup sizes at a glance</h2>
         <p>
           Most Costa hot drinks come in three sizes: small, medium and large. Older Costa menus
@@ -80,12 +87,6 @@ export default function Page() {
           lists the serving volume beside each drink for exactly this reason.
         </p>
 
-        <h2>Size examples we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-cup-sizes" />
-          ))}
-        </div>
 
         <h2>What each size really changes: price, milk and calories</h2>
         <p>

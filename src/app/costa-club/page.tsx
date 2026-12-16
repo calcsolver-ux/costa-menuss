@@ -59,6 +59,12 @@ export default function Page() {
         Many websites still say 8 Beans earns a free drink. That rule ended in August 2023, when Costa raised the target to 10 Beans. If a page says 8, its other Costa Club facts may be old too.
       </p>
 
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-club" />
+        ))}
+      </div>
+
       <h2>The Free Drink Maths, Worked Out</h2>
       <table>
         <thead>
@@ -86,11 +92,6 @@ export default function Page() {
       <p>
         Express machine drinks earn Beans too, at roughly half the shop price. But you cannot spend a free-drink reward at a machine. Earn cheap at the machine, then redeem in a store. Our <Link href="/costa-express-menu/">Costa Express prices</Link> page shows where machines save most.
       </p>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-club" />
-        ))}
-      </div>
 
       <h2>Swaps: Spend 2 Beans on Extras</h2>
       <p>

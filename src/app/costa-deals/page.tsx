@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/cat-toasties-lunch.webp" alt="Costa deals — toastie and coffee lunch deal" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Items that anchor the deals</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-deals" />
+          ))}
+        </div>
+
         <h2>Costa deals at a glance, by channel</h2>
         <p>
           Most confusion online comes from pages that mix in-store promotions with delivery-app
@@ -63,13 +70,6 @@ export default function Page() {
             <tr><td>Breakfast bundles</td><td>Delivery apps</td><td>Higher than in store</td><td>App hours, fees extra</td></tr>
           </tbody>
         </table>
-
-        <h2>Items that anchor the deals</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-deals" />
-          ))}
-        </div>
 
 
         <h2>Breakfast deal: the morning bundle</h2>

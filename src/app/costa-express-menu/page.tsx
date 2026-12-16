@@ -47,6 +47,12 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/images/cat-hot-drinks.webp" alt="Costa coffee menu — hot drinks including latte and cappuccino" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
 
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-express-menu" />
+        ))}
+      </div>
+
       <h2>Costa Express Prices at a Glance</h2>
       <table>
         <thead>
@@ -92,11 +98,6 @@ export default function Page() {
       <p>
         Food is not part of Costa Express either. The machine sells drinks only. Any <Link href="/menu/breakfast/croissant/">croissant</Link> or sandwich beside it belongs to the petrol station or supermarket hosting the machine, at that shop&apos;s prices.
       </p>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-express-menu" />
-        ))}
-      </div>
 
       <h2>Why Machine Prices Change From Place to Place</h2>
       <p>

@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/espresso.webp" alt="Costa menus UK — cheapest Costa drinks including espresso and tea" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Cheap picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="cheapest-costa-drinks" />
+          ))}
+        </div>
+
         <h2>The cheapest Costa drinks, ranked by channel</h2>
         <p>
           &ldquo;Cheapest&rdquo; only means something once you name the channel, because the same
@@ -76,12 +83,6 @@ export default function Page() {
           itself, which is where the easy savings hide.
         </p>
 
-        <h2>Cheap picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="cheapest-costa-drinks" />
-          ))}
-        </div>
 
         <h2>Express machines: half the shop price</h2>
         <p>

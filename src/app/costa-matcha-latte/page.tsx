@@ -88,6 +88,13 @@ export default function Page() {
         2026 and are labelled by where you buy.
       </p>
 
+      <h2>Costa Matcha Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-matcha-latte" />
+        ))}
+      </div>
+
       <h2>Costa Matcha Latte Prices at a Glance</h2>
       <table>
         <thead>
@@ -135,12 +142,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Costa Matcha Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-matcha-latte" />
-        ))}
-      </div>
 
       <p>
         London, stations, airports and motorway services usually charge more

@@ -88,6 +88,13 @@ export default function Page() {
         hope. We label each price by channel instead.
       </p>
 
+      <h2>Latte and Related Coffees</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-latte-price" />
+        ))}
+      </div>
+
       <h2>Costa Latte Price by Size and Where You Buy</h2>
       <table>
         <thead>
@@ -134,12 +141,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Latte and Related Coffees</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-latte-price" />
-        ))}
-      </div>
 
       <p>
         The jump from small to medium is the sneaky one. It adds over £1 to the

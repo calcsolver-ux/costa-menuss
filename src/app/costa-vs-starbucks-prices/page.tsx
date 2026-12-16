@@ -56,6 +56,13 @@ export default function Page() {
           Start from our <Link href="/">Costa menu with prices</Link> if you want the wider
           range behind the basket.
         </p>
+        <h2>Costa basket items we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-vs-starbucks-prices" />
+          ))}
+        </div>
+
         <h2>The fair basket: both sides priced, by channel</h2>
         <p>
           The basket uses plain, year-round items that both chains sell in some form: core
@@ -96,12 +103,6 @@ export default function Page() {
           menu</Link> guide, and in your own basket only if you price both sides at the counter.
         </p>
 
-        <h2>Costa basket items we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-vs-starbucks-prices" />
-          ))}
-        </div>
 
         <h2>How a fair Costa vs Starbucks comparison works</h2>
         <p>

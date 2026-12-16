@@ -38,6 +38,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/cat-christmas.webp" alt="Costa Christmas menu — festive drinks and bakes with prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Christmas items we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {items.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-christmas-menu" />
+          ))}
+        </div>
+
         <h2>Christmas drinks and prices at a glance</h2>
         <p>
           Costa does not publish one national price list, so read the channel labels carefully.
@@ -65,12 +72,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Christmas items we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {items.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-christmas-menu" />
-          ))}
-        </div>
 
         <p>
           Note the size trap: a small Gingerbread Latte from £4.55 sits close to a medium

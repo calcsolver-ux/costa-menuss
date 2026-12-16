@@ -85,6 +85,13 @@ export default function Page() {
         list, so every price below is labelled in store, delivery, or Express.
       </p>
 
+      <h2>Popular Costa Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-drinks-menu" />
+        ))}
+      </div>
+
       <h2>Costa Drinks Prices at a Glance</h2>
       <p>
         In-store prices are typical high-street prices for a medium drink.
@@ -217,12 +224,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Popular Costa Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-drinks-menu" />
-        ))}
-      </div>
 
       <p>
         Calories are for a medium drink with semi-skimmed milk, from
