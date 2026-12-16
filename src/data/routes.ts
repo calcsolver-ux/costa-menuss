@@ -1,0 +1,27 @@
+// All static guide routes (used by sitemap). Item/category/blog routes are
+// added from data/CMS in sitemap.ts.
+export const GUIDE_ROUTES = [
+  "/costa-drinks-menu/",
+  "/costa-latte-price/",
+  "/costa-matcha-latte/",
+  "/costa-breakfast-menu/",
+  "/costa-food-menu/",
+  "/costa-calories/",
+  "/costa-express-menu/",
+  "/costa-club/",
+  "/costa-coffee-near-me/",
+  "/costa-christmas-menu/",
+  "/costa-deals/",
+  "/costa-vegan-menu/",
+  "/is-costa-halal/",
+  "/costa-delivery/",
+  "/costa-allergen-menu/",
+  "/costa-student-discount/",
+  "/blog/",
+  "/faq/",
+  "/about-us/",
+  "/contact-us/",
+  "/privacy-policy/",
+  "/disclaimer/",
+  "/terms/",
+];
