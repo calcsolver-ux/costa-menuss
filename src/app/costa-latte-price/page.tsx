@@ -6,7 +6,7 @@ import { ITEMS } from "@/data/menu";
 export const metadata = pageMeta({
   title: "Costa Latte Price UK December 2026 | Small, Medium, Large",
   description:
-    "How much is a latte at Costa? Medium £4.40–£4.45 in store, £4.55–£4.75 on delivery, from £2.20 at Express. Sizes, calories and cheapest ways to order.",
+    "Check the Costa menu medium latte price in the UK, with in-store, delivery, and Costa Express prices. Updated 15 December 2026.",
   path: "/costa-latte-price/",
 });
 
