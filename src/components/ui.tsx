@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { SITE, NAV } from "@/data/site";
+import { SITE } from "@/data/site";
+import { MainNav } from "@/components/nav";
 import { CATEGORIES, itemAlt, itemImage, type Item } from "@/data/menu";
 
 export function JsonLd({ data }: { data: object }) {
@@ -44,17 +45,11 @@ export function Logo({ light = false }: { light?: boolean }) {
 export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-paper/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
+      <div className="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
         <Link href="/" aria-label="Costa Menu home">
           <Logo />
         </Link>
-        <nav className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-brand-dark">
-          {NAV.map((n) => (
-            <Link key={n.href} href={n.href} className="hover:text-accent-dark">
-              {n.label}
-            </Link>
-          ))}
-        </nav>
+        <MainNav />
       </div>
     </header>
   );
@@ -92,6 +87,11 @@ export function Footer() {
             <li><Link href="/costa-calories/" className="hover:text-white">Costa Calories</Link></li>
             <li><Link href="/costa-club/" className="hover:text-white">Costa Club &amp; Beans</Link></li>
             <li><Link href="/costa-deals/" className="hover:text-white">Costa Deals</Link></li>
+            <li><Link href="/costa-iced-drinks-menu/" className="hover:text-white">Iced Drinks &amp; Frappé</Link></li>
+            <li><Link href="/costa-toasties-menu/" className="hover:text-white">Toasties &amp; Lunch</Link></li>
+            <li><Link href="/costa-cakes-menu/" className="hover:text-white">Cakes &amp; Bakes</Link></li>
+            <li><Link href="/cheapest-costa-drinks/" className="hover:text-white">Cheapest Costa Drinks</Link></li>
+            <li><Link href="/costa-vs-starbucks-prices/" className="hover:text-white">Costa vs Starbucks</Link></li>
             <li><Link href="/blog/" className="hover:text-white">Blog</Link></li>
           </ul>
         </div>

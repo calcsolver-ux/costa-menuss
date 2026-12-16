@@ -427,6 +427,10 @@ export default function Page() {
         than counter prices, and fees stack on top. Order ahead in the{" "}
         <Link href="/costa-club/">Costa app</Link> and collect instead.
       </p>
+      <p>
+        For the hot lunch counter in detail, see our <Link href="/costa-toasties-menu/">Costa toasties and lunch menu</Link>,
+        and for the sweet cabinet, the <Link href="/costa-cakes-menu/">Costa cakes and bakes menu</Link>.
+      </p>
 
 
       <Faq faqs={FAQS} />

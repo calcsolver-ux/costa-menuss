@@ -453,6 +453,11 @@ export default function Page() {
         baps, toasties and cakes that go with each drink. For the full picture,
         start from the <Link href="/">Costa menu with prices homepage</Link>.
       </p>
+      <p>
+        Going cold? See the <Link href="/costa-iced-drinks-menu/">Costa iced drinks and frappé menu</Link>.
+        Prefer something sweet and hot? Our <Link href="/costa-hot-chocolate-menu/">hot chocolate and chai menu</Link> covers prices,
+        and the <Link href="/costa-cup-sizes/">cup sizes and caffeine guide</Link> explains Primo, Medio and Massimo.
+      </p>
 
 
       <Faq faqs={FAQS} />

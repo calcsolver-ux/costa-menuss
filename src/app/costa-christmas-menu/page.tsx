@@ -148,6 +148,10 @@ export default function Page() {
           change without notice. Confirm at the till or in the app, and see our{" "}
           <Link href="/faq/">FAQs</Link> and <Link href="/blog/">blog</Link> for updates.
         </p>
+        <p>
+          Christmas is one stop in the year-round rotation — see our{" "}
+          <Link href="/costa-seasonal-drinks/">Costa seasonal drinks hub</Link> for autumn, spring and summer ranges too.
+        </p>
       </GuideShell>
     </>
   );
