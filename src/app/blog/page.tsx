@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Costa Menu Blog | Prices, Deals & Guides",
+  title: "Costa Menu Blog | Prices, Deals & Updates",
   description: "Costa menu news, price changes, seasonal launches and money-saving guides, checked and dated.",
   path: "/blog/",
 });
@@ -21,7 +21,7 @@ export default async function BlogIndex() {
       {posts.length === 0 ? (
         <p className="mt-8 rounded-2xl border border-border bg-white p-6">
           Our first posts are on the way. Meanwhile, start with the{" "}
-          <Link href="/" className="font-semibold text-accent-dark underline">Costa menu with prices guide</Link>.
+          <Link href="/" className="font-semibold text-accent-dark underline">Costa menu with prices in the UK</Link>.
         </p>
       ) : (
         <div className="mt-8 space-y-5">

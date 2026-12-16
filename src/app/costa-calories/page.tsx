@@ -72,7 +72,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-hot-drinks.webp"
-        alt="Costa menu — Hot Drinks"
+        alt="Costa coffee menu — hot drinks including latte and cappuccino"
         width={1200}
         height={800}
         className="mt-2 w-full rounded-2xl object-cover"
@@ -250,6 +250,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Lowest-Calorie Costa Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-calories" />
+        ))}
+      </div>
+
       <p>
         Two rows need care. The flat white shows 108 calories with semi-skimmed
         milk in store, but 151 with whole milk. Same drink, same cup, different
@@ -472,12 +480,6 @@ export default function Page() {
         cocoa or cinnamon adds flavour for almost nothing.
       </p>
 
-      <h2>Lowest-Calorie Costa Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

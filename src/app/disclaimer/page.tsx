@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { SITE } from "@/data/site";
 
 export const metadata = pageMeta({
-  title: "Disclaimer | Costa Menu Guide",
+  title: "Disclaimer | Costa Menu",
   description: "Independent guide disclaimer: not affiliated with Costa Coffee; prices are dated examples and vary by store.",
   path: "/disclaimer/",
 });

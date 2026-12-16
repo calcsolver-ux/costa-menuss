@@ -39,7 +39,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/items/espresso.webp" alt="Costa menu — espresso" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/items/espresso.webp" alt="Costa menus UK — espresso, the cheapest drink" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>The short answer, without the voucher-site fog</h2>
         <p>
           Search for a Costa student discount and you will find pages promising 10% off, discount
@@ -63,6 +63,14 @@ export default function Page() {
             <tr><td>NHS / Blue Light Card</td><td>No standing till discount</td><td>Watch for gift-card-type or app promotions</td></tr>
           </tbody>
         </table>
+
+        <h2>Budget picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-student-discount" />
+          ))}
+        </div>
+
         <p>The NHS picture mirrors the student one: no everyday percentage off, with offers tending to be gift-card style or time-limited app promotions. Verify current terms before travelling to a store expecting money off.</p>
 
         <h2>Beans: the discount that actually exists</h2>
@@ -128,12 +136,6 @@ export default function Page() {
           <Link href="/is-costa-halal/">is Costa halal</Link> before ordering meat items.
         </p>
 
-        <h2>Budget picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

@@ -53,7 +53,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-breakfast.webp"
-        alt="Costa menu — Breakfast"
+        alt="Costa menus UK — breakfast baps and croissants"
         width={1200}
         height={800}
         className="mt-2 w-full rounded-2xl object-cover"
@@ -159,6 +159,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Costa Breakfast Items</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {itemsByCategory("breakfast").map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-breakfast-menu" />
+        ))}
+      </div>
+
       <p>
         In-store prices are usually a little lower than delivery prices for the
         same item. London, stations, airports and motorway services sit at the
@@ -308,12 +316,6 @@ export default function Page() {
         in store almost always wins.
       </p>
 
-      <h2>Costa Breakfast Items</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {itemsByCategory("breakfast").map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

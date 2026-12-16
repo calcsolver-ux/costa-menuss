@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { CATEGORIES, categoryBySlug, itemsByCategory } from "@/data/menu";
+import { CATEGORIES, categoryAlt, categoryBySlug, itemsByCategory } from "@/data/menu";
 import { Breadcrumbs, ItemCard, JsonLd } from "@/components/ui";
 import { pageMeta, breadcrumbSchema, itemListSchema } from "@/lib/seo";
 
@@ -38,10 +38,10 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       </h1>
       <p className="mt-3 max-w-3xl text-lg leading-8">{cat.intro}</p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={cat.image} alt={`Costa menu — ${cat.name}`} width={1200} height={630} className="mt-6 aspect-[21/9] w-full rounded-3xl object-cover" />
+      <img src={cat.image} alt={categoryAlt(cat)} width={1200} height={630} className="mt-6 aspect-[21/9] w-full rounded-3xl object-cover" />
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => (
-          <ItemCard key={item.slug} item={item} />
+          <ItemCard key={item.slug} item={item} altContext={cat.slug} />
         ))}
       </div>
       <p className="mt-8 text-sm text-muted">

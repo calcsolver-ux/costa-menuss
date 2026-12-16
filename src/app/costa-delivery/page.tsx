@@ -39,7 +39,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/items/iced-latte.webp" alt="Costa menu — iced latte" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/items/iced-latte.webp" alt="Costa delivery menu — iced latte" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>Same drink, three prices</h2>
         <p>
           This is the comparison most menu pages never make. Costa has no single national price,
@@ -61,6 +61,14 @@ export default function Page() {
             <tr><td>Lunch deal (toastie + coffee)</td><td>£6.49 promoted</td><td>Lunch meal listed at £10</td><td>—</td></tr>
           </tbody>
         </table>
+
+        <h2>Popular delivery items we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-delivery" />
+          ))}
+        </div>
+
         <p>Location moves prices too: in December 2026 the same latte was £4.55 in Rustington and £4.75 in London Forest Hill and Staines.</p>
 
         <h2>The fees maths on a single coffee</h2>
@@ -130,12 +138,6 @@ export default function Page() {
           order reaches you.
         </p>
 
-        <h2>Popular delivery items we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

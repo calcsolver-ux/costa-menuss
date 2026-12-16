@@ -76,6 +76,32 @@ export const ITEMS: Item[] = [
   { slug: "all-butter-mince-pie", name: "All Butter Mince Pie", category: "christmas", inStore: "from £3.00", delivery: null, calories: null, blurb: "The classic festive bake, while stocks last.", tags: ["seasonal"] },
 ];
 
+
+const ALT_PREFIXES = [
+  "Costa menus UK",
+  "Costa menu prices",
+  "Costa coffee menu",
+  "Costa menus",
+] as const;
+
+const altIndex = (seed: string) =>
+  [...seed].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % ALT_PREFIXES.length;
+
+/** Natural, varied keyword alt text for a menu item photo. */
+export function itemAlt(item: Item, context = ""): string {
+  const prefix = ALT_PREFIXES[altIndex(item.slug + context)];
+  const category = CATEGORIES.find((c) => c.slug === item.category)?.name;
+  return category
+    ? `${prefix} — ${item.name} (${category.toLowerCase()})`
+    : `${prefix} — ${item.name}`;
+}
+
+/** Natural, varied keyword alt text for a category photo. */
+export function categoryAlt(category: Category): string {
+  const prefix = ALT_PREFIXES[altIndex(category.slug)];
+  return `${prefix} — ${category.name} with UK prices`;
+}
+
 export const itemImage = (slug: string) => `/images/items/${slug}.webp`;
 export const itemsByCategory = (cat: string) => ITEMS.filter((i) => i.category === cat);
 export const categoryBySlug = (slug: string) => CATEGORIES.find((c) => c.slug === slug);

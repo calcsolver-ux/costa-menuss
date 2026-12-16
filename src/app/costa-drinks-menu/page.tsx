@@ -68,7 +68,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-hot-drinks.webp"
-        alt="Costa menu — Hot Drinks"
+        alt="Costa coffee menu — hot drinks including latte and cappuccino"
         width={1200}
         height={675}
         className="mt-4 aspect-[16/9] w-full rounded-2xl object-cover"
@@ -216,6 +216,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Popular Costa Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-drinks-menu" />
+        ))}
+      </div>
+
       <p>
         Calories are for a medium drink with semi-skimmed milk, from
         Costa&apos;s official nutrition guide. Change the size or milk and the
@@ -325,7 +333,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-iced-drinks.webp"
-        alt="Costa menu — Iced Drinks"
+        alt="Costa menus UK — iced drinks with UK prices"
         width={1200}
         height={675}
         loading="lazy"
@@ -372,7 +380,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-frappes.webp"
-        alt="Costa menu — Frappés"
+        alt="Costa menu prices — blended frappé drinks"
         width={1200}
         height={675}
         loading="lazy"
@@ -446,12 +454,6 @@ export default function Page() {
         start from the <Link href="/">Costa menu with prices homepage</Link>.
       </p>
 
-      <h2>Popular Costa Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

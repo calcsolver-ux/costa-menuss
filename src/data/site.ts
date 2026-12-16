@@ -2,14 +2,14 @@
 // When the real domain is bought, change baseUrl (and cmsBaseUrl) here only;
 // sitemap, canonicals, OG and schema all derive from these values.
 export const SITE = {
-  brand: "Costa Menu Guide",
-  baseUrl: "https://costa-menu-guide.example.com",
+  brand: "Costa Menu",
+  baseUrl: "https://costa-menu.example.com",
   cmsBaseUrl: "https://cms.example.com",
   instagramOfficial: "https://www.instagram.com/costacoffee/",
   email: "hello@example.com", // TODO: real mailbox once domain is bought
   priceChecked: "15 December 2026",
   disclaimer:
-    "Independent guide. This website is not affiliated with, endorsed by, or connected to Costa Coffee or The Coca-Cola Company. Prices are examples checked on the date shown and vary by store and channel — always confirm in store or in the app before ordering.",
+    "Costa Menu is an independent website and is not affiliated with, endorsed by, or connected to Costa Coffee or The Coca-Cola Company. Prices are examples checked on the date shown and vary by store and channel — always confirm in store or in the app before ordering.",
 };
 
 export const NAV = [

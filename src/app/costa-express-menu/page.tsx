@@ -45,7 +45,7 @@ export default function Page() {
         Prices were checked on 15 December 2026. There is no national machine price list, because each host site sets its own prices. So every figure below is an honest range, with the place it came from.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/cat-hot-drinks.webp" alt="Costa menu — Hot Drinks" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
+      <img src="/images/cat-hot-drinks.webp" alt="Costa coffee menu — hot drinks including latte and cappuccino" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
 
       <h2>Costa Express Prices at a Glance</h2>
       <table>
@@ -94,7 +94,7 @@ export default function Page() {
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} />
+          <ItemCard key={item.slug} item={item} altContext="costa-express-menu" />
         ))}
       </div>
 

@@ -5,7 +5,7 @@ import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.baseUrl),
-  title: "Costa Menu With Prices in the UK (2026) | Full Guide",
+  title: "Costa Menu | UK Prices, Drinks & Food",
   description:
     "Costa menu prices in the UK checked December 2026: latte £4.40 in store, delivery and Express prices labelled, Christmas menu, breakfast, calories and Costa Club.",
   openGraph: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "Costa menu prices labelled by where you buy: in store, delivery apps, or Costa Express machines.",
     url: SITE.baseUrl,
-    images: [{ url: `${SITE.baseUrl}/images/og-default.webp`, width: 1200, height: 630, alt: "Costa menu — latte and muffin" }],
+    images: [{ url: `${SITE.baseUrl}/images/og-default.webp`, width: 1200, height: 630, alt: "Costa menus UK — croissant and toastie with menu prices" }],
   },
 };
 

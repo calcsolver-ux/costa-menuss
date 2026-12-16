@@ -2,7 +2,7 @@ import { GuideShell } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Terms of Use | Costa Menu Guide",
+  title: "Terms of Use | Costa Menu",
   description: "Terms for using this independent Costa menu price guide.",
   path: "/terms/",
 });

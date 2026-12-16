@@ -37,7 +37,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/cat-christmas.webp" alt="Costa menu — Christmas drinks and festive bakes" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/cat-christmas.webp" alt="Costa Christmas menu — festive drinks and bakes with prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>Christmas drinks and prices at a glance</h2>
         <p>
           Costa does not publish one national price list, so read the channel labels carefully.
@@ -64,6 +64,14 @@ export default function Page() {
             <tr><td>Terry&apos;s Chocolate Orange Hot Chocolate</td><td>£4.95</td><td>£5.45–£6.00</td><td>343 kcal</td></tr>
           </tbody>
         </table>
+
+        <h2>Christmas items we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {items.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-christmas-menu" />
+          ))}
+        </div>
+
         <p>
           Note the size trap: a small Gingerbread Latte from £4.55 sits close to a medium
           everyday <Link href="/costa-latte-price/">latte at £4.40 to £4.45</Link>. Delivery
@@ -133,12 +141,6 @@ export default function Page() {
           includes pork items such as pigs in blankets.
         </p>
 
-        <h2>Christmas items we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {items.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

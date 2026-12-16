@@ -43,7 +43,7 @@ export default function Page() {
         This guide explains the store types, why hours and prices change, and how to check your nearest Costa before you travel. Details were checked on 15 December 2026.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/hero.webp" alt="Costa menu — Costa Coffee store" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
+      <img src="/images/hero.webp" alt="Costa menus UK — Costa Coffee store counter" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
 
       <h2>How Many Costa Stores Are There in the UK?</h2>
       <p>
@@ -103,7 +103,7 @@ export default function Page() {
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} />
+          <ItemCard key={item.slug} item={item} altContext="costa-coffee-near-me" />
         ))}
       </div>
 

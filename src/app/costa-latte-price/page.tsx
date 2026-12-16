@@ -64,7 +64,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/items/latte.webp"
-        alt="Costa menu — Latte"
+        alt="Costa menus UK — medium latte"
         width={1200}
         height={675}
         className="mt-4 aspect-[16/9] w-full rounded-2xl object-cover"
@@ -133,6 +133,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Latte and Related Coffees</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-latte-price" />
+        ))}
+      </div>
+
       <p>
         The jump from small to medium is the sneaky one. It adds over £1 to the
         bill. The jump from medium to large is only about 35p, so large is
@@ -233,7 +241,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/items/iced-latte.webp"
-        alt="Costa menu — Iced Latte"
+        alt="Costa menu prices — iced latte"
         width={1200}
         height={675}
         loading="lazy"
@@ -259,12 +267,6 @@ export default function Page() {
         spend Beans on a Swap.
       </p>
 
-      <h2>Latte and Related Coffees</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

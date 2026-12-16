@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { SITE } from "@/data/site";
 
 export const metadata = pageMeta({
-  title: "Privacy Policy | Costa Menu Guide",
+  title: "Privacy Policy | Costa Menu",
   description: "How this independent Costa menu guide handles data: no accounts, minimal cookies, and what analytics may collect.",
   path: "/privacy-policy/",
 });

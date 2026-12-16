@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ITEMS, categoryBySlug, itemBySlug, itemImage, itemsByCategory } from "@/data/menu";
+import { ITEMS, categoryBySlug, itemAlt, itemBySlug, itemImage, itemsByCategory } from "@/data/menu";
 import { Breadcrumbs, ItemCard, JsonLd } from "@/components/ui";
 import { pageMeta, breadcrumbSchema } from "@/lib/seo";
 
@@ -43,7 +43,7 @@ export default async function ItemPage({ params }: { params: Promise<{ category:
         Costa {it.name} Price in the UK
       </h1>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={itemImage(it.slug)} alt={`Costa menu — ${it.name}`} width={1200} height={900} className="mt-6 aspect-[4/3] w-full rounded-3xl object-cover" />
+      <img src={itemImage(it.slug)} alt={itemAlt(it, "item-page")} width={1200} height={900} className="mt-6 aspect-[4/3] w-full rounded-3xl object-cover" />
       <p className="mt-6 text-lg leading-8">{it.blurb}</p>
       <div className="prose-guide">
         <h2>{it.name} price and calories</h2>
@@ -61,9 +61,9 @@ export default async function ItemPage({ params }: { params: Promise<{ category:
           Costa does not publish one national price list, so the same item
           costs different amounts in different stores. Delivery apps usually
           add a markup before fees. See our{" "}
-          <Link href="/">Costa menu with prices guide</Link> for how the three
+          <Link href="/">Costa menu with prices in the UK</Link> for how the three
           channels compare, and the{" "}
-          <Link href="/costa-calories/">Costa calories guide</Link> for how
+          <Link href="/costa-calories/">Costa calories page</Link> for how
           size and milk choice change the numbers.
         </p>
         <p>
@@ -76,7 +76,7 @@ export default async function ItemPage({ params }: { params: Promise<{ category:
           <h2 className="font-serif text-2xl font-bold text-brand-dark">You may also like</h2>
           <div className="mt-4 grid gap-5 sm:grid-cols-3">
             {related.map((r) => (
-              <ItemCard key={r.slug} item={r} />
+              <ItemCard key={r.slug} item={r} altContext="related" />
             ))}
           </div>
         </section>

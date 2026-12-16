@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const posts = await fetchPosts();
   const post = posts.find((p) => p.slug === slug);
-  if (!post) return { title: "Blog | Costa Menu Guide", robots: { index: false } };
+  if (!post) return { title: "Blog | Costa Menu", robots: { index: false } };
   return pageMeta({ title: post.title, description: post.excerpt.slice(0, 155), path: `/blog/${post.slug}/` });
 }
 
@@ -39,7 +39,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
       <p className="mt-2 text-sm text-muted">{post.date.slice(0, 10)}</p>
       {post.featuredImage && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={post.featuredImage} alt={`Costa menu — ${post.title}`} width={1200} height={675} className="mt-6 aspect-video w-full rounded-3xl object-cover" />
+        <img src={post.featuredImage} alt={`Costa menus UK — ${post.title}`} width={1200} height={675} className="mt-6 aspect-video w-full rounded-3xl object-cover" />
       )}
       <div className="prose-guide" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
     </div>

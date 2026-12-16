@@ -3,8 +3,8 @@ import { pageMeta } from "@/lib/seo";
 import { SITE } from "@/data/site";
 
 export const metadata = pageMeta({
-  title: "Contact Us | Costa Menu Guide",
-  description: "Contact the Costa Menu Guide team about a price correction, a missing item, or anything else on the site.",
+  title: "Contact Us | Costa Menu",
+  description: "Contact the Costa Menu team about a price correction, a missing item, or anything else on the site.",
   path: "/contact-us/",
 });
 

@@ -68,7 +68,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/cat-toasties-lunch.webp"
-        alt="Costa menu — Toasties & Lunch"
+        alt="Costa menu prices — toasties and lunch items"
         width={1200}
         height={800}
         className="mt-2 w-full rounded-2xl object-cover"
@@ -161,6 +161,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Costa Toasties, Lunch and Cakes</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-food-menu" />
+        ))}
+      </div>
+
       <p>
         The jump from basic to premium is big. A{" "}
         <Link href="/menu/toasties-lunch/philly-cheesesteak-toastie/">
@@ -420,12 +428,6 @@ export default function Page() {
         <Link href="/costa-club/">Costa app</Link> and collect instead.
       </p>
 
-      <h2>Costa Toasties, Lunch and Cakes</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

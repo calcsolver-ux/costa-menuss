@@ -39,7 +39,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/items/chocolate-brownie.webp" alt="Costa menu — chocolate brownie" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/items/chocolate-brownie.webp" alt="Costa allergen menu — chocolate brownie" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>Read this first: no item is promised allergen-free</h2>
         <p>
           Costa teams use shared equipment for milk, syrups and food: the same steam wands,
@@ -66,6 +66,14 @@ export default function Page() {
             <tr><td>Sesame and other seeds</td><td>Seeded breads and toast, some wraps and snacks</td><td>Check the specific bread in your item</td></tr>
           </tbody>
         </table>
+
+        <h2>Items named in this guide</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-allergen-menu" />
+          ))}
+        </div>
+
         <p>
           The table is a map, not a matrix. Recipes rotate with the seasons — the{" "}
           <Link href="/costa-christmas-menu/">Christmas menu</Link> alone adds hazelnut, almond
@@ -116,12 +124,6 @@ export default function Page() {
         </ul>
         <p>Shared kitchens also matter for <Link href="/is-costa-halal/">halal observance</Link>, <Link href="/costa-delivery/">delivery</Link> and <Link href="/costa-express-menu/">Express machine</Link> drinks. A <Link href="/costa-deals/">deal</Link> or <Link href="/costa-club/">Club</Link> Swap needs the same checks as any order.</p>
 
-        <h2>Items named in this guide</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

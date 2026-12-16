@@ -39,7 +39,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/items/vegan-ham-cheeze-toastie.webp" alt="Costa menu — Vegan Ham & Cheeze Toastie" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/items/vegan-ham-cheeze-toastie.webp" alt="Costa vegan menu — Vegan Ham & Cheeze Toastie" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>Vegan at Costa at a glance</h2>
         <p>
           Start with the honest summary. Drinks are easy: most coffee and tea drinks can be made
@@ -64,6 +64,14 @@ export default function Page() {
             <tr><td>Americano, espresso, teas</td><td>Espresso £1.95–£2.45 in store</td><td>Naturally dairy-free as served black</td></tr>
           </tbody>
         </table>
+
+        <h2>Vegan picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-vegan-menu" />
+          ))}
+        </div>
+
 
         <h2>Plant milk charges: soya free, oat and coconut about 45p</h2>
         <p>
@@ -119,12 +127,6 @@ export default function Page() {
           our <Link href="/costa-coffee-near-me/">Costa near me guide</Link>.
         </p>
 
-        <h2>Vegan picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

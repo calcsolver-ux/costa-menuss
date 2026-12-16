@@ -66,7 +66,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/items/matcha-latte.webp"
-        alt="Costa menu — Matcha Latte"
+        alt="Costa coffee menu — matcha latte"
         width={1200}
         height={675}
         className="mt-4 aspect-[16/9] w-full rounded-2xl object-cover"
@@ -134,6 +134,14 @@ export default function Page() {
           </tr>
         </tbody>
       </table>
+
+      <h2>Costa Matcha Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {HIGHLIGHTS.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-matcha-latte" />
+        ))}
+      </div>
+
       <p>
         London, stations, airports and motorway services usually charge more
         than the in-store figure. Delivery prices also change by store, so your
@@ -177,7 +185,7 @@ export default function Page() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/items/iced-matcha-latte.webp"
-        alt="Costa menu — Iced Matcha Latte"
+        alt="Costa menus — iced matcha latte"
         width={1200}
         height={675}
         loading="lazy"
@@ -297,12 +305,6 @@ export default function Page() {
         extra flavours.
       </p>
 
-      <h2>Costa Matcha Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {HIGHLIGHTS.map((item) => (
-          <ItemCard key={item.slug} item={item} />
-        ))}
-      </div>
 
       <Faq faqs={FAQS} />
 

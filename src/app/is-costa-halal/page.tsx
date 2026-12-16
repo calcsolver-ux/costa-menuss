@@ -39,7 +39,7 @@ export default function Page() {
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/items/latte.webp" alt="Costa menu — latte" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <img src="/images/items/latte.webp" alt="Costa coffee menu — latte" width={1200} height={675} className="w-full rounded-2xl object-cover" />
         <h2>The short answer</h2>
         <p>
           Costa does not hold blanket halal certification for its UK stores, and we found no
@@ -81,6 +81,14 @@ export default function Page() {
             <tr><td>Cakes, muffins, cookies</td><td>Muffins around £3.60 in store</td><td>Check ingredients item by item</td></tr>
           </tbody>
         </table>
+
+        <h2>Meat-free picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="is-costa-halal" />
+          ))}
+        </div>
+
         <p>
           For breakfast, the egg and mushroom bap is the natural swap for the sausage and bacon
           baps on the <Link href="/costa-breakfast-menu/">Costa breakfast menu</Link>. At lunch,
@@ -127,12 +135,6 @@ export default function Page() {
           expecting money off.
         </p>
 
-        <h2>Meat-free picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
 
         <Faq faqs={faqs} />
         <p>

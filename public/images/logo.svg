@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Costa Menu logo">
+  <rect width="64" height="64" rx="15" fill="#5C1226"/>
+  <path d="M44.3 16.2 A20 20 0 1 0 44.3 47.8" fill="none" stroke="#FBF6EF" stroke-width="5.8" stroke-linecap="round"/>
+  <path d="M30.5 27.5c-1.5-2 1.5-3 0-5M35.5 27.5c-1.5-2 1.5-3 0-5" fill="none" stroke="#FBF6EF" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M25.5 29.5h15l-1.7 11a3.6 3.6 0 0 1-3.5 3h-4.6a3.6 3.6 0 0 1-3.5-3Z" fill="#B97F35"/>
+  <path d="M40.5 32h1.2a3.8 3.8 0 0 1 0 7.6h-1.8" fill="none" stroke="#B97F35" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M24.8 46.2h16.4" stroke="#B97F35" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

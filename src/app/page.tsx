@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { CATEGORIES, ITEMS, itemsByCategory } from "@/data/menu";
+import { CATEGORIES, ITEMS, categoryAlt, itemsByCategory } from "@/data/menu";
 import { SITE } from "@/data/site";
 import { Faq, ItemCard, JsonLd } from "@/components/ui";
 import { faqSchema, itemListSchema, pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Costa Menu With Prices in the UK (2026) | Full Guide",
+  title: "Costa Menu With Prices in the UK (2026) | Costa Menu",
   description:
     "A medium latte on the Costa menu costs about £4.40 to £4.45 in store in most UK towns. Prices checked 15 December 2026, labelled in store, on delivery, or from a Costa Express machine.",
   path: "/",
@@ -150,7 +150,7 @@ export default function HomePage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/hero.webp"
-            alt="Costa menu — latte, cappuccino, croissant and toastie on a cafe table"
+            alt="Costa menus UK — latte, cappuccino, croissant and toastie on a cafe table"
             width={1200}
             height={900}
             className="aspect-[4/3] w-full rounded-3xl border border-border object-cover shadow-sm"
@@ -566,7 +566,7 @@ export default function HomePage() {
         </h2>
         <p className="mt-3 max-w-3xl leading-7">
           Browse the full Costa menu by category, or jump straight to the
-          drinks and food people order most. Every card links to its own guide
+          drinks and food people order most. Every card links to its own page
           with in-store and delivery prices and calories.
         </p>
 
@@ -580,7 +580,7 @@ export default function HomePage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={`/images/cat-${c.slug}.webp`}
-                  alt={`Costa menu — ${c.name}`}
+                  alt={categoryAlt(c)}
                   width={640}
                   height={480}
                   loading="lazy"

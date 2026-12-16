@@ -17,7 +17,7 @@ export function pageMeta(opts: {
       title: opts.title,
       description: opts.description,
       url,
-      images: [{ url: `${SITE.baseUrl}/images/og-default.webp`, width: 1200, height: 630, alt: "Costa menu — latte and muffin" }],
+      images: [{ url: `${SITE.baseUrl}/images/og-default.webp`, width: 1200, height: 630, alt: "Costa menus UK — croissant and toastie with menu prices" }],
     },
     twitter: { card: "summary_large_image", title: opts.title, description: opts.description },
   };

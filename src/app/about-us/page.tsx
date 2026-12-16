@@ -3,7 +3,7 @@ import { GuideShell } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "About Us | Costa Menu Guide",
+  title: "About Us | Costa Menu",
   description: "Who runs this independent Costa menu guide, how prices are checked, and why every price is labelled by channel.",
   path: "/about-us/",
 });
@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <GuideShell title="About Us" crumbs={[{ name: "Home", href: "/" }, { name: "About Us", href: "/about-us/" }]}>
       <p>
-        Costa Menu Guide is an independent price guide for Costa Coffee in the
+        Costa Menu is an independent price resource for Costa Coffee in the
         UK. We started it because Costa does not publish one national price
         list, and most menu pages online print a single price with no date and
         no source. A latte can cost £4.40 in one town, £4.75 on a delivery app

@@ -43,7 +43,7 @@ export default function Page() {
         This guide explains how Costa Beans really work in December 2026, including Swaps, expiry dates, Treat Drop surprises and the mistakes that waste Beans. Details were checked on 15 December 2026.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/items/latte.webp" alt="Costa menu — Latte" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
+      <img src="/images/items/latte.webp" alt="Costa menus UK — medium latte" width={1200} height={800} loading="lazy" className="mt-4 w-full rounded-2xl object-cover" />
 
       <h2>How Costa Beans Work</h2>
       <p>
@@ -88,7 +88,7 @@ export default function Page() {
       </p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} />
+          <ItemCard key={item.slug} item={item} altContext="costa-club" />
         ))}
       </div>
 
