@@ -6,12 +6,12 @@ import { ITEMS } from "@/data/menu";
 export const metadata = pageMeta({
   title: "Costa vs Starbucks Prices UK 2026: Fair Basket Compared",
   description:
-    "Costa vs Starbucks prices compared fairly: a dated Costa basket checked 15 Dec 2026, the like-for-like method, and Starbucks prices marked check in store.",
+    "Costa vs Starbucks prices compared fairly: a dated Costa basket checked 15 Dec 2026, dated Starbucks UK guide and delivery prices. The channel decides the winner.",
   path: "/costa-vs-starbucks-prices/",
 });
 
 const faqs = [
-  { q: "Is Costa cheaper than Starbucks in the UK?", a: "We cannot honestly say from the evidence we hold. Our research files contain dated Costa prices checked 15 December 2026, but no verified Starbucks UK prices, so this page publishes the Costa side of a fair basket and marks every Starbucks price as check in store rather than inventing a winner." },
+  { q: "Is Costa cheaper than Starbucks in the UK?", a: "It depends on the channel. On November 2026 UK in-store guide prices a Starbucks Tall latte (355ml) was about £3.95 against a Costa medium latte (352ml) at £4.40-£4.45 in store, so Starbucks was cheaper at the counter. On delivery it flips: Costa medium latte £4.55-£4.75 against Starbucks latte £4.85-£5.00 at named Coventry and Birmingham stores on Deliveroo. Starbucks publishes no national price list, so your branch may differ." },
   { q: "How much is a medium latte at Costa?", a: "A medium Costa latte was £4.40 to £4.45 in store and £4.55 to £4.75 on delivery apps in checks dated 15 December 2026. The medium serving is listed at 352ml. Compare it only with a Starbucks drink of a stated similar size, bought through the same channel." },
   { q: "What is the cheapest coffee at Costa?", a: "An espresso at £1.95 to £2.45 in store is the cheapest coffee on our Costa list, followed by an Americano at £3.80 to £4.20 in store. A Costa Express machine drink at £2.20 to £2.95 is cheaper than a cafe latte, but it is a machine price, not a like-for-like cafe price." },
   { q: "Does Costa charge extra for plant milk?", a: "Soya milk is free at Costa. Oat and coconut milk usually add about 45p per drink, checked December 2026. Any fair Costa vs Starbucks basket must add the same milk choice on both sides, and the Starbucks charge needs checking in store because we hold no verified figure." },
@@ -35,46 +35,47 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
       <GuideShell
         title="Costa vs Starbucks Prices in the UK (December 2026)"
-        intro="Costa vs Starbucks is the comparison everyone asks for and most pages fake. Our research holds dated Costa prices checked 15 December 2026, but no verified Starbucks UK prices — so here is the full Costa basket, the fair method, and a Starbucks column honestly marked check in store."
+        intro="Costa vs Starbucks is the comparison everyone asks for and most pages fake. Our research holds dated Costa prices checked 15 December 2026, against dated Starbucks UK guide and delivery prices — and the honest result: Starbucks is cheaper at the counter, Costa is cheaper on delivery."
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/latte.webp" alt="Costa menus UK — medium latte for a Costa vs Starbucks price comparison" width={1200} height={675} className="w-full rounded-2xl object-cover" />
-        <h2>The short answer: no invented winner</h2>
+        <h2>The short answer: the channel decides the winner</h2>
         <p>
-          Is Costa cheaper than Starbucks? On the evidence in our own research files, that
-          question cannot be answered yet, and any page that answers it with a single confident
-          number should make you suspicious. We checked Costa prices item by item on 15 December
-          2026 and labelled each one by channel — in store or on delivery apps — because those
-          two prices for the same drink are routinely different. Our research notes contain no
-          equivalent dated, branch-named Starbucks UK prices at all. Rather than copying an
-          undated figure from another website, guessing, or quietly comparing a Costa counter
-          price with a Starbucks delivery price, this page does the comparison properly in two
-          stages. First, it publishes a fixed basket of everyday items with the Costa side fully
-          priced. Second, it gives you the exact method to fill in the Starbucks side in about
-          five minutes at your local branches, so the verdict you reach is about your town, your
-          size and your usual order — not about a screenshot somebody took months ago in a
-          different city. Start from our <Link href="/">Costa menu with prices</Link> if you want
-          the wider range behind the basket.
+          Is Costa cheaper than Starbucks? Split by channel, there is now a dated answer. At
+          the counter, November 2026 UK menu-guide prices put a Starbucks Tall latte (355ml) at
+          about £3.95, against a Costa medium latte (352ml) at £4.40 to £4.45 in store in our
+          15 December 2026 checks — near-identical sizes, and Starbucks about 45p cheaper. On
+          delivery apps the result flips: the Costa medium latte was £4.55 to £4.75 delivered,
+          while a Starbucks latte on Deliveroo was £4.85 at Coventry Broadgate and £5.00 at
+          Birmingham Colmore Row in December 2026 listings. Two cautions keep this honest.
+          Starbucks publishes no national price list — every store sets its own prices, and
+          London, station and airport branches charge more — so the counter figures are typical
+          high-street guide prices, not a promise at your branch. And comparing one chain counter
+          price with the other delivery price, as most pages do, rigs the result either way.
+          Start from our <Link href="/">Costa menu with prices</Link> if you want the wider
+          range behind the basket.
         </p>
-        <h2>The fair basket: Costa priced, Starbucks to check</h2>
+        <h2>The fair basket: both sides priced, by channel</h2>
         <p>
           The basket uses plain, year-round items that both chains sell in some form: core
           coffees, one iced drink, one tea, one toastie-style lunch item and two bakery items.
           Costa prices below were checked on 15 December 2026 and are labelled by channel.
-          Starbucks prices are marked check in store because they are unverified in our
-          research; we will only replace them with dated prices we can stand behind.
+          Starbucks counter prices are November 2026 UK menu-guide prices (Tall 355ml unless
+          stated; Starbucks publishes no national list, so branches vary), and Starbucks
+          delivery prices are December 2026 Deliveroo listings at named stores. Items we could
+          not date on the Starbucks side stay marked check in store.
         </p>
         <table>
           <thead>
             <tr><th>Basket item</th><th>Costa (checked 15 Dec 2026)</th><th>Starbucks</th><th>Fair-comparison note</th></tr>
           </thead>
           <tbody>
-            <tr><td>Medium latte</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Check in store — unverified</td><td>Costa medium serving listed at 352ml; match the closest stated size</td></tr>
-            <tr><td>Medium cappuccino</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Check in store — unverified</td><td>Costa medium serving listed at 332ml</td></tr>
+            <tr><td>Medium latte</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Tall (355ml) about £3.95 in store guide; £4.85–£5.00 delivery</td><td>Near-identical sizes: Costa medium 352ml vs Starbucks Tall 355ml</td></tr>
+            <tr><td>Medium cappuccino</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Tall about £3.95 in store guide; £4.85–£5.00 delivery</td><td>Costa medium serving listed at 332ml</td></tr>
             <tr><td>Flat white</td><td>£4.35 in store; £4.55–£4.75 delivery</td><td>Check in store — unverified</td><td>Costa serves one smaller size, about 241ml</td></tr>
-            <tr><td>Americano</td><td>£3.80–£4.20 in store; £4.05–£4.25 delivery</td><td>Check in store — unverified</td><td>State black or with milk on both sides</td></tr>
-            <tr><td>Iced latte</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Check in store — unverified</td><td>Costa serving listed at 380ml including ice space</td></tr>
+            <tr><td>Americano</td><td>£3.80–£4.20 in store; £4.05–£4.25 delivery</td><td>Tall about £3.35 in store guide; £4.45–£4.55 delivery</td><td>State black or with milk on both sides</td></tr>
+            <tr><td>Iced latte</td><td>£4.40–£4.45 in store; £4.55–£4.75 delivery</td><td>Tall about £4.05 in store guide; £4.90–£5.05 delivery</td><td>Costa serving listed at 380ml including ice space</td></tr>
             <tr><td>Matcha latte</td><td>£4.95 in store; £5.15–£5.35 delivery</td><td>Check in store — unverified</td><td>Same milk on both sides; see plant-milk charges below</td></tr>
             <tr><td>English breakfast tea</td><td>Around £3.50 in store; £3.49–£3.70 delivery</td><td>Check in store — unverified</td><td>Compare like with like: plain tea, no extras</td></tr>
             <tr><td>Ham &amp; cheese toastie</td><td>Around £4.50 in store; £4.49–£4.60 delivery</td><td>Check in store — unverified</td><td>Closest hot sandwich equivalent; recipes differ</td></tr>
@@ -86,8 +87,10 @@ export default function Page() {
           Adding the in-store Costa figures gives a basket of roughly £40.80 to £41.85. Treat
           that as a benchmark, not a checkout total: three items are around-prices, the range
           mixes typical stores, and no single branch is guaranteed to charge every figure in it.
-          Its job is to give the Starbucks side something honest to beat or lose to once you
-          record real board prices. The hot chocolate is deliberately left out of the total
+          On the four drinks now priced on both sides, Starbucks guide counter prices run about
+          35p to 85p below Costa in store, while Costa delivery prices run about 10p to 45p
+          below the named Starbucks delivery listings — the channel, not the chain, is doing
+          most of the work. The hot chocolate is deliberately left out of the total
           because our Costa data holds a delivery price (£4.70 to £4.90) but no verified in-store
           price; it belongs in our <Link href="/costa-hot-chocolate-menu/">Costa hot chocolate
           menu</Link> guide, and in your own basket only if you price both sides at the counter.
@@ -196,18 +199,19 @@ export default function Page() {
           single order. If the totals land within a pound or so, the honest verdict is that
           price does not separate the two for your order, and taste, seating, queue length and
           loyalty should decide. If one side wins clearly on your dated, same-day figures, that
-          is a result worth trusting, because you can show your working. When we obtain verified,
-          dated Starbucks UK prices through the same method, we will publish them in the table
-          above with the branch type and date attached; until then, check in store is the only
-          accurate entry we can print. For the full Costa range behind every figure here, see
+          is a result worth trusting, because you can show your working. Our Starbucks figures
+          above are dated guide and named-store delivery prices, not your branch board — the
+          five minutes with both boards still beats any website, including this one. For the full Costa range behind every figure here, see
           the <Link href="/costa-drinks-menu/">Costa drinks menu</Link> and{" "}
           <Link href="/costa-food-menu/">Costa food menu</Link>.
         </p>
 
         <Faq faqs={faqs} />
         <p>
-          Costa prices checked 15 December 2026 and labelled by channel; Starbucks prices are
-          unverified in our research and marked check in store throughout. Prices change and
+          Costa prices checked 15 December 2026 and labelled by channel; Starbucks counter
+          prices are November 2026 UK menu-guide prices and delivery prices are December 2026
+          Deliveroo listings at named Coventry and Birmingham stores, checked 16 December 2026.
+          Starbucks publishes no national price list, so branch prices vary. Prices change and
           vary by branch, so the board in front of you is the final word. This is an independent
           guide and is not affiliated with Costa Coffee or Starbucks. See our{" "}
           <Link href="/faq/">FAQs</Link> and <Link href="/blog/">blog</Link> for updates.

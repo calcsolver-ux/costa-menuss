@@ -6,7 +6,7 @@ import { ITEMS } from "@/data/menu";
 export const metadata = pageMeta({
   title: "Costa Cup Sizes & Caffeine 2026: Primo, Medio, Massimo",
   description:
-    "Costa cup sizes explained: Primo, Medio and Massimo, verified serving volumes like the 352ml medium latte, size prices, and honest caffeine guidance.",
+    "Costa cup sizes explained: Primo, Medio and Massimo, verified serving volumes like the 352ml medium latte, size prices, and caffeine in mg by drink and size.",
   path: "/costa-cup-sizes/",
 });
 
@@ -14,8 +14,8 @@ const faqs = [
   { q: "What do Primo, Medio and Massimo mean at Costa?", a: "They are the older Costa names for small, medium and large. Newer boards say small, medium and large, but they mean the same three cups. Most hot drinks come in those three sizes, while a flat white comes in one smaller size." },
   { q: "How many ml is a medium Costa latte?", a: "A medium Costa latte serving is listed at 352ml, with 146 calories using semi-skimmed milk. That is a serving volume for that recipe, not a universal Medio cup capacity: a medium cappuccino lists 332ml and a medium Americano 340ml." },
   { q: "How many ml are Primo and Massimo cups?", a: "We do not hold verified universal millilitre figures for the small (Primo) and large (Massimo) cups in our research, and third-party sites disagree. We publish only verified serving volumes and mark the rest check in store rather than inventing a capacity." },
-  { q: "How much caffeine is in a Costa latte?", a: "We could not verify an official Costa caffeine figure in milligrams in our research, and websites quote conflicting exact numbers. Treat those as guesses. If caffeine matters to you, ask in store, choose a smaller size, or ask what decaf options are available that day." },
-  { q: "Is a Costa flat white stronger than a latte?", a: "It tastes stronger because it is a smaller drink, about 241ml, with velvety microfoam and less milk diluting the coffee. Its exact caffeine in milligrams is unverified in our research, so stronger-tasting should not be read as a precise caffeine claim." },
+  { q: "How much caffeine is in a Costa latte?", a: "About 200mg in a medium, 325mg in a large, and 100mg in a small drink-in latte (200mg for a small takeaway, which gets an extra shot), from Costa published caffeine guide for UK stores checked 16 December 2026. Figures are approximate and vary with extraction." },
+  { q: "Is a Costa flat white stronger than a latte?", a: "Yes. A Costa flat white has about 241mg of caffeine in its single roughly 241ml size, more than a medium latte at about 200mg, and it tastes stronger too because there is less milk diluting the coffee." },
   { q: "Why is a small Costa latte 92 calories in store but 115 as takeaway?", a: "The takeaway cup holds more, so more milk goes into the same small order. A small latte with semi-skimmed milk lists 92 calories when you drink in and 115 calories as a takeaway. Same name, different cup, different serving." },
   { q: "Which Costa size is best value?", a: "For a latte, small was £3.00 to £3.30, medium £4.40 to £4.45 and large about £4.75 to £4.80 in store in December 2026 checks. The small-to-medium jump adds over £1, while medium to large adds about 35p, so large is better value per sip if you will finish it." },
 ];
@@ -35,7 +35,7 @@ export default function Page() {
       <JsonLd data={breadcrumbSchema(crumbs.map((c) => ({ name: c.name, path: c.href })))} />
       <GuideShell
         title="Costa Cup Sizes and Caffeine: Primo, Medio and Massimo Explained"
-        intro="Costa cup sizes run small, medium and large — Primo, Medio and Massimo on older menus. Here are the serving volumes we can verify, the size price ladder, and an honest answer on caffeine in a Costa latte: no verified milligram figure exists in our research."
+        intro="Costa cup sizes run small, medium and large — Primo, Medio and Massimo on older menus. Here are the serving volumes we can verify, the size price ladder, and caffeine in milligrams by drink and size from Costa published UK caffeine guide."
         crumbs={crumbs}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -124,32 +124,29 @@ export default function Page() {
           servings and calorie counts.
         </p>
 
-        <h2>Caffeine in a Costa latte: what we can and cannot verify</h2>
+        <h2>Caffeine in a Costa latte: milligrams by drink and size</h2>
         <p>
-          Here is the honest answer first. Our research files and existing pages contain no
-          verified caffeine figure in milligrams for a Costa latte, a flat white or any other
-          Costa drink, and our calories guide already records that we could not verify the exact
-          milligram numbers quoted by websites against an official Costa caffeine table.
-          Third-party caffeine figures for Costa drinks conflict wildly, which is exactly what
-          you would expect when numbers are copied between sites without a dated source, a shot
-          count or a stated size. Publishing one of those numbers here, dressed up as fact,
-          would fail the same test we apply to prices. So the caffeine column below is blank
-          where the evidence is blank, and the useful guidance is about how to order, not about
-          a decimal point nobody can source. If Costa publishes an official caffeine table we
-          can check, this page will carry those figures with the date attached; until then,
-          check in store is the accurate entry.
+          Costa publishes caffeine figures in its Store Allergen Guide for UK stores, and the
+          table below follows that guide (festive 2026 edition, valid 22 October 2026 to 6
+          January 2027), checked on 16 December 2026. The pattern is shot-based: one Costa
+          espresso shot carries about 100mg of caffeine, so drinks rise by shots, not by milk.
+          That is why a medium latte (about 200mg) has less caffeine than a medium cappuccino
+          or Americano (about 325mg) — the latte gets one shot fewer at that size — and why a
+          small takeaway latte jumps to about 200mg while a small drink-in latte stays at about
+          100mg. Treat every figure as approximate: caffeine varies with the beans, grind and
+          extraction, so the cup in your hand will not match the table to the milligram.
         </p>
         <table>
           <thead>
-            <tr><th>Drink</th><th>Verified caffeine (mg)</th><th>What we can say</th></tr>
+            <tr><th>Drink</th><th>Caffeine (mg, approx.)</th><th>What we can say</th></tr>
           </thead>
           <tbody>
-            <tr><td>Latte (small, medium, large)</td><td>Not verified — check in store</td><td>Medium serving 352ml, 146 kcal with semi-skimmed milk</td></tr>
-            <tr><td>Cappuccino</td><td>Not verified — check in store</td><td>Medium serving 332ml, 140 kcal</td></tr>
-            <tr><td>Flat white</td><td>Not verified — check in store</td><td>One smaller size, about 241ml; tastes stronger through less milk</td></tr>
-            <tr><td>Americano</td><td>Not verified — check in store</td><td>Medium serving 340ml, 18 kcal</td></tr>
-            <tr><td>Espresso</td><td>Not verified — check in store</td><td>Single serving, 6 kcal; cheapest coffee at £1.95–£2.45 in store</td></tr>
-            <tr><td>Matcha latte</td><td>Not verified — check in store</td><td>Contains caffeine from the tea; it is not caffeine-free and not coffee</td></tr>
+            <tr><td>Latte</td><td>Small 100mg drink-in / 200mg takeaway; medium 200mg; large 325mg</td><td>Medium serving 352ml, 146 kcal with semi-skimmed milk</td></tr>
+            <tr><td>Cappuccino</td><td>Small 200mg; medium 325mg; large 400mg</td><td>Medium serving 332ml, 140 kcal</td></tr>
+            <tr><td>Flat white</td><td>241mg (one size)</td><td>About 241ml; more caffeine than a medium latte, less milk</td></tr>
+            <tr><td>Americano</td><td>Small 200mg; medium 325mg; large 400mg</td><td>Medium serving 340ml, 18 kcal</td></tr>
+            <tr><td>Espresso</td><td>Single about 100mg; double about 200mg</td><td>Single serving, 6 kcal; cheapest coffee at £1.95–£2.45 in store</td></tr>
+            <tr><td>Matcha latte</td><td>Medium about 99mg</td><td>Caffeine comes from the tea; it is not caffeine-free and not coffee</td></tr>
             <tr><td>Hot chocolate</td><td>Not verified — check in store</td><td>297ml serving, 252 kcal; sauce contains milk, so never dairy-free</td></tr>
             <tr><td>Teas and infusions</td><td>Not verified — check in store</td><td>Range includes English breakfast, Earl Grey, green, mint, fruit infusions and a decaf tea</td></tr>
           </tbody>
@@ -193,7 +190,7 @@ export default function Page() {
           to medium. Order large only when you will finish it, because the roughly 35p upgrade
           is good value per sip and wasted money per abandoned cup. Treat flat white and cortado
           as the concentrated, smaller-serving choices. And treat every exact caffeine number
-          you meet online with suspicion until it arrives with a source, a size and a date.
+          you meet online with suspicion until it arrives with a source, a size and a date — the figures above carry all three.
           Compare the whole range on the <Link href="/costa-drinks-menu/">Costa drinks
           menu</Link>, and find your nearest branch through our{" "}
           <Link href="/costa-coffee-near-me/">Costa near me guide</Link>.
@@ -202,8 +199,9 @@ export default function Page() {
         <Faq faqs={faqs} />
         <p>
           Serving volumes and prices checked 15 December 2026 against our research and existing
-          pages; universal Primo and Massimo cup capacities and all caffeine milligram figures
-          remain unverified and are marked check in store. Recipes change, so confirm size,
+          pages; caffeine figures follow Costa published UK Store Allergen Guide (festive 2026
+          edition), checked 16 December 2026, and are approximate. Universal Primo and Massimo
+          cup capacities remain unverified and are marked check in store. Recipes change, so confirm size,
           nutrition and allergen details in store. This is an independent guide and is not
           affiliated with Costa Coffee. See our <Link href="/faq/">FAQs</Link> and{" "}
           <Link href="/blog/">blog</Link> for updates.
