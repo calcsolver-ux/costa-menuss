@@ -5,7 +5,7 @@ export const SITE = {
   baseUrl: "https://costamenu.co",
   cmsBaseUrl: "https://cms.costamenu.co",
   instagramOfficial: "https://www.instagram.com/costacoffee/",
-  email: "hello@costamenu.co", // TODO: create this mailbox in hosting, or replace with the real one
+  email: "calcsolver@gmail.com",
   priceChecked: "15 December 2026",
   disclaimer:
     "Costa Menu is an independent website and is not affiliated with, endorsed by, or connected to Costa Coffee or The Coca-Cola Company. Prices are examples checked on the date shown and vary by store and channel — always confirm in store or in the app before ordering.",
