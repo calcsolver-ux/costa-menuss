@@ -90,6 +90,13 @@ export default function Page() {
         picture, start at the <Link href="/">Costa menu with prices</Link>.
       </p>
 
+      <h2>Costa Toasties, Lunch and Cakes</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-food-menu" />
+        ))}
+      </div>
+
       <h2>Costa Toasties: All Price Tiers</h2>
       <p>
         Toasties carry the lunch menu, and they split into three clear price
@@ -162,12 +169,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Costa Toasties, Lunch and Cakes</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-food-menu" />
-        ))}
-      </div>
 
       <p>
         The jump from basic to premium is big. A{" "}

@@ -59,11 +59,11 @@ const FAQS = [
 ];
 
 const JUMP_LINKS = [
+  { label: "Menu Items & Cards", href: "#menu-cards" },
   { label: "Prices at a Glance", href: "#prices-at-a-glance" },
   { label: "Hot Drinks", href: "#hot-drinks" },
   { label: "Iced Drinks & Frappés", href: "#iced-drinks" },
   { label: "Christmas Menu", href: "#christmas" },
-  { label: "Menu Items & Cards", href: "#menu-cards" },
   { label: "Breakfast", href: "#breakfast" },
   { label: "Calories", href: "#calories" },
   { label: "Costa Club", href: "#costa-club" },
@@ -170,6 +170,84 @@ export default function HomePage() {
             ))}
           </ul>
         </nav>
+      </section>
+
+      {/* Menu cards up top, right after the hero */}
+      <section id="menu-cards" className="mx-auto max-w-6xl px-4 pt-12">
+        <h2 className="font-serif text-3xl font-bold text-brand-dark">
+          Costa Menu Items &amp; Cards
+        </h2>
+        <p className="mt-3 max-w-3xl leading-7">
+          Browse the full Costa menu by category, or jump straight to the
+          drinks and food people order most. Every card links to its own page
+          with in-store and delivery prices and calories.
+        </p>
+
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {CATEGORIES.map((c) => (
+            <article
+              key={c.slug}
+              className="overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition hover:shadow-md"
+            >
+              <Link href={`/menu/${c.slug}/`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`/images/cat-${c.slug}.webp`}
+                  alt={categoryAlt(c)}
+                  width={640}
+                  height={480}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </Link>
+              <div className="p-4">
+                <h3 className="font-bold text-brand-dark">
+                  <Link href={`/menu/${c.slug}/`} className="hover:text-accent-dark">
+                    Costa {c.name}
+                  </Link>
+                </h3>
+                <p className="mt-1 text-sm leading-6">{c.intro}</p>
+                <Link
+                  href={`/menu/${c.slug}/`}
+                  className="mt-3 inline-block rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-white hover:bg-brand-dark"
+                >
+                  View {c.name}
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <h3 className="mt-12 font-serif text-2xl font-bold text-brand-dark">
+          Top Hot Items
+        </h3>
+        <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {topItems.map((item) => (
+            <ItemCard key={item.slug} item={item} />
+          ))}
+        </div>
+
+        {CATEGORIES.map((c) => (
+          <div key={c.slug} className="mt-12">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="font-serif text-2xl font-bold text-brand-dark">
+                Costa {c.name}
+              </h3>
+              <Link
+                href={`/menu/${c.slug}/`}
+                className="text-sm font-semibold text-accent-dark underline underline-offset-2"
+              >
+                View all {c.name}
+              </Link>
+            </div>
+            <p className="mt-2 max-w-3xl leading-7">{c.intro}</p>
+            <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {itemsByCategory(c.slug).map((item) => (
+                <ItemCard key={item.slug} item={item} />
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
 
       {/* Doc sections, part 1 */}
@@ -559,83 +637,6 @@ export default function HomePage() {
         </p>
       </div>
 
-      {/* Menu cards in the middle */}
-      <section id="menu-cards" className="mx-auto max-w-6xl px-4 pt-12">
-        <h2 className="font-serif text-3xl font-bold text-brand-dark">
-          Costa Menu Items &amp; Cards
-        </h2>
-        <p className="mt-3 max-w-3xl leading-7">
-          Browse the full Costa menu by category, or jump straight to the
-          drinks and food people order most. Every card links to its own page
-          with in-store and delivery prices and calories.
-        </p>
-
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {CATEGORIES.map((c) => (
-            <article
-              key={c.slug}
-              className="overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition hover:shadow-md"
-            >
-              <Link href={`/menu/${c.slug}/`}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={`/images/cat-${c.slug}.webp`}
-                  alt={categoryAlt(c)}
-                  width={640}
-                  height={480}
-                  loading="lazy"
-                  className="aspect-[4/3] w-full object-cover"
-                />
-              </Link>
-              <div className="p-4">
-                <h3 className="font-bold text-brand-dark">
-                  <Link href={`/menu/${c.slug}/`} className="hover:text-accent-dark">
-                    Costa {c.name}
-                  </Link>
-                </h3>
-                <p className="mt-1 text-sm leading-6">{c.intro}</p>
-                <Link
-                  href={`/menu/${c.slug}/`}
-                  className="mt-3 inline-block rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-white hover:bg-brand-dark"
-                >
-                  View {c.name}
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
-
-        <h3 className="mt-12 font-serif text-2xl font-bold text-brand-dark">
-          Top Hot Items
-        </h3>
-        <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {topItems.map((item) => (
-            <ItemCard key={item.slug} item={item} />
-          ))}
-        </div>
-
-        {CATEGORIES.map((c) => (
-          <div key={c.slug} className="mt-12">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-serif text-2xl font-bold text-brand-dark">
-                Costa {c.name}
-              </h3>
-              <Link
-                href={`/menu/${c.slug}/`}
-                className="text-sm font-semibold text-accent-dark underline underline-offset-2"
-              >
-                View all {c.name}
-              </Link>
-            </div>
-            <p className="mt-2 max-w-3xl leading-7">{c.intro}</p>
-            <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {itemsByCategory(c.slug).map((item) => (
-                <ItemCard key={item.slug} item={item} />
-              ))}
-            </div>
-          </div>
-        ))}
-      </section>
 
       {/* Doc sections, part 2 */}
       <div className="prose-guide mx-auto max-w-4xl px-4">

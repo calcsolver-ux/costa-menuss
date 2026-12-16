@@ -92,6 +92,13 @@ export default function Page() {
         and simple swaps that cut calories without ruining the taste.
       </p>
 
+      <h2>Lowest-Calorie Costa Drinks</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-calories" />
+        ))}
+      </div>
+
       <h2>Costa Drink Calories Table</h2>
       <p>
         These figures are for a medium drink made with semi-skimmed milk,
@@ -251,12 +258,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Lowest-Calorie Costa Drinks</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-calories" />
-        ))}
-      </div>
 
       <p>
         Two rows need care. The flat white shows 108 calories with semi-skimmed

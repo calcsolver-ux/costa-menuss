@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/iced-latte.webp" alt="Costa menus UK — iced latte from the Costa iced drinks and frappé menu with prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Popular iced picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-iced-drinks-menu" />
+          ))}
+        </div>
+
         <h2>Costa iced drinks at a glance</h2>
         <p>
           Cold drinks at Costa split into three families, and knowing which family you are
@@ -73,12 +80,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Popular iced picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-iced-drinks-menu" />
-          ))}
-        </div>
 
         <h2>Iced coffee: the same price as hot, fewer calories</h2>
         <p>

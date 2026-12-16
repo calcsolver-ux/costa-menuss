@@ -77,6 +77,13 @@ export default function Page() {
         Costa has no single national price list.
       </p>
 
+      <h2>Costa Breakfast Items</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {itemsByCategory("breakfast").map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-breakfast-menu" />
+        ))}
+      </div>
+
       <h2>Costa Breakfast Menu Prices at a Glance</h2>
       <table>
         <thead>
@@ -160,12 +167,6 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Costa Breakfast Items</h2>
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        {itemsByCategory("breakfast").map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-breakfast-menu" />
-        ))}
-      </div>
 
       <p>
         In-store prices are usually a little lower than delivery prices for the

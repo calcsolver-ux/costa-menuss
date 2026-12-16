@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/blueberry-muffin.webp" alt="Costa menus UK — blueberry muffin from the Costa cakes and bakes menu with prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Cakes and bakes we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-cakes-menu" />
+          ))}
+        </div>
+
         <h2>The Costa cakes menu at a glance</h2>
         <p>
           The sweet cabinet is the easiest part of Costa to overspend in, because everything
@@ -74,12 +81,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Cakes and bakes we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-cakes-menu" />
-          ))}
-        </div>
 
         <h2>Cookies, flapjacks and brownies: the £3.15 tier</h2>
         <p>

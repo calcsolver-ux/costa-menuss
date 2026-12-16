@@ -52,6 +52,13 @@ export default function Page() {
           <Link href="/">Costa menu with prices</Link>.
         </p>
 
+        <h2>Items named in this guide</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-allergen-menu" />
+          ))}
+        </div>
+
         <h2>Where the big allergens hide</h2>
         <table>
           <thead>
@@ -67,12 +74,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Items named in this guide</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-allergen-menu" />
-          ))}
-        </div>
 
         <p>
           The table is a map, not a matrix. Recipes rotate with the seasons — the{" "}

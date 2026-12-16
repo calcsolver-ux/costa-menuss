@@ -52,6 +52,13 @@ export default function Page() {
           actually pay, start with our <Link href="/">Costa menu with prices</Link>.
         </p>
 
+        <h2>Budget picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-student-discount" />
+          ))}
+        </div>
+
         <h2>What students, NHS staff and Blue Light holders can check</h2>
         <table>
           <thead>
@@ -64,12 +71,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Budget picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-student-discount" />
-          ))}
-        </div>
 
         <p>The NHS picture mirrors the student one: no everyday percentage off, with offers tending to be gift-card style or time-limited app promotions. Verify current terms before travelling to a store expecting money off.</p>
 

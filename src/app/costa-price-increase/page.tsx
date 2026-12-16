@@ -48,6 +48,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/matcha-latte.webp" alt="Costa menus UK — matcha latte after the October 2026 Costa price increase" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Drinks affected by the rise</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-price-increase" />
+          ))}
+        </div>
+
         <h2>October 2026 Costa price increase at a glance</h2>
         <p>
           Start with the channel warning, because it explains most arguments about Costa prices.
@@ -82,12 +89,6 @@ export default function Page() {
           down size by size.
         </p>
 
-        <h2>Drinks affected by the rise</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-price-increase" />
-          ))}
-        </div>
 
         <h2>Dated log: every rise we can source</h2>
         <p>

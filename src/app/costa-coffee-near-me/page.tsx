@@ -56,6 +56,12 @@ export default function Page() {
         Costa started in London in 1971 and is now owned by The Coca-Cola Company. That scale is why a Costa turns up in places other chains skip.
       </p>
 
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        {cards.map((item) => (
+          <ItemCard key={item.slug} item={item} altContext="costa-coffee-near-me" />
+        ))}
+      </div>
+
       <h2>The Different Types of Costa Store</h2>
       <table>
         <thead>
@@ -101,11 +107,6 @@ export default function Page() {
       <p>
         <Link href="/costa-deals/">Deals</Link> also depend on the store. <Link href="/costa-breakfast-menu/">Breakfast</Link> offers before 11am, lunch bundles and afternoon cake deals run at participating stores only. A travel-hub Costa may not run them at all.
       </p>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {cards.map((item) => (
-          <ItemCard key={item.slug} item={item} altContext="costa-coffee-near-me" />
-        ))}
-      </div>
 
       <h2>How to Find Your Nearest Costa</h2>
       <p>

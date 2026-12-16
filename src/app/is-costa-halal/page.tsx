@@ -59,6 +59,13 @@ export default function Page() {
           substitute for certification.
         </p>
 
+        <h2>Meat-free picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="is-costa-halal" />
+          ))}
+        </div>
+
         <h2>What you can order instead</h2>
         <p>
           Plenty of the menu contains no meat at all. The table below pulls together the most
@@ -82,12 +89,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Meat-free picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="is-costa-halal" />
-          ))}
-        </div>
 
         <p>
           For breakfast, the egg and mushroom bap is the natural swap for the sausage and bacon

@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/hot-chocolate.webp" alt="Costa menus UK — hot chocolate and chai latte with UK prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Hot chocolate and chai picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-hot-chocolate-menu" />
+          ))}
+        </div>
+
         <h2>Costa hot chocolate and chai prices at a glance</h2>
         <p>
           Costa does not publish one national price list, which is why websites disagree about
@@ -80,12 +87,6 @@ export default function Page() {
           these drinks sit against an espresso, a tea and an Express machine.
         </p>
 
-        <h2>Hot chocolate and chai picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-hot-chocolate-menu" />
-          ))}
-        </div>
 
         <h2>The classic hot chocolate, and the white version</h2>
         <p>

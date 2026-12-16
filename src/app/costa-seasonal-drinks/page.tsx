@@ -44,6 +44,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/cat-christmas.webp" alt="Costa menus — Costa seasonal drinks, from Christmas lattes to summer iced specials" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Seasonal items we track now: Christmas 2026</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {items.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-seasonal-drinks" />
+          ))}
+        </div>
+
         <h2>Costa seasonal drinks rotation at a glance</h2>
         <p>
           Read this table as a calendar, not a promise. Costa sells seasonal ranges while stocks
@@ -75,12 +82,6 @@ export default function Page() {
           <Link href="/">Costa menu with prices</Link> homepage.
         </p>
 
-        <h2>Seasonal items we track now: Christmas 2026</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {items.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-seasonal-drinks" />
-          ))}
-        </div>
 
         <h2>Christmas: the live seasonal range</h2>
         <p>

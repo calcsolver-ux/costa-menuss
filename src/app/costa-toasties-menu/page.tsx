@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/items/ham-cheese-toastie.webp" alt="Costa menus — ham and cheese toastie from the Costa toasties and lunch menu with UK prices" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>Toasties and lunch picks we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-toasties-menu" />
+          ))}
+        </div>
+
         <h2>The costa toastie menu at a glance</h2>
         <p>
           Start with the shape of the range. Three toasties share the basic tier and the same
@@ -74,12 +81,6 @@ export default function Page() {
           </tbody>
         </table>
 
-        <h2>Toasties and lunch picks we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-toasties-menu" />
-          ))}
-        </div>
 
         <h2>The three toastie price tiers, honestly compared</h2>
         <p>

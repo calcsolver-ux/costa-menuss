@@ -40,6 +40,13 @@ export default function Page() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/cat-hot-drinks.webp" alt="Costa menus — hot drinks and food a Costa gift card can be spent on" width={1200} height={675} className="w-full rounded-2xl object-cover" />
+        <h2>What a gift card buys: items we track</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {picks.map((item) => (
+            <ItemCard key={item.slug} item={item} altContext="costa-gift-card" />
+          ))}
+        </div>
+
         <h2>Costa gift card facts at a glance</h2>
         <p>
           This guide sticks to what our December 2026 research actually found, and says so where
@@ -74,12 +81,6 @@ export default function Page() {
           because those are the only answers that will be honoured at a till.
         </p>
 
-        <h2>What a gift card buys: items we track</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {picks.map((item) => (
-            <ItemCard key={item.slug} item={item} altContext="costa-gift-card" />
-          ))}
-        </div>
 
         <h2>Checking your Costa gift card balance safely</h2>
         <p>
