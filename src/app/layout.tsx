@@ -5,6 +5,9 @@ import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.baseUrl),
+  verification: {
+    google: "BNg52vimjcaHoAXtLiJ6d5Jae9CQVHvs4_ab3tAca9E",
+  },
   title: "Costa Menu | UK Prices, Drinks & Food",
   description:
     "Costa menu prices in the UK checked December 2026: latte £4.40 in store, delivery and Express prices labelled, Christmas menu, breakfast, calories and Costa Club.",
