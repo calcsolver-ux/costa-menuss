@@ -471,7 +471,7 @@ export default function Page() {
         can cost under £3.
       </p>
       <p>
-        Prices were checked on against Costa&apos;s official menu and nutrition
+        Prices were checked on 15 December 2026 against Costa&apos;s official menu and nutrition
         information and delivery listings. Costa can change prices at any time,
         and your store board is always the final word. This is an independent
         guide and is not affiliated with Costa Coffee.

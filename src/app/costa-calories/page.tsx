@@ -86,7 +86,7 @@ export default function Page() {
       </p>
       <p>
         This page gives you the real figures from Costa&apos;s official UK
-        nutrition guide, checked on. You will find drink calories by size and
+        nutrition guide, checked on 15 December 2026. You will find drink calories by size and
         milk, food calories, the{" "}
         <Link href="/costa-allergen-menu/">costa allergen menu</Link> rules,
         and simple swaps that cut calories without ruining the taste.
@@ -497,7 +497,7 @@ export default function Page() {
         drink and food together.
       </p>
       <p>
-        Figures were checked on against Costa&apos;s official UK nutrition and
+        Figures were checked on 15 December 2026 against Costa&apos;s official UK nutrition and
         allergen information. Recipes can change, and your store board is
         always the final word. This is an independent guide and is not
         affiliated with Costa Coffee.

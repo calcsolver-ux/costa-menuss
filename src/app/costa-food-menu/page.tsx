@@ -444,7 +444,7 @@ export default function Page() {
         them.
       </p>
       <p>
-        Prices were checked on against delivery listings and Costa&apos;s own
+        Prices were checked on 15 December 2026 against delivery listings and Costa&apos;s own
         announcements. Your store board is always the final word. This is an
         independent guide and is not affiliated with Costa Coffee.
       </p>

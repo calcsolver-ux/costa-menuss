@@ -327,7 +327,7 @@ export default function Page() {
         fees, and use a reusable cup to earn free drinks twice as fast.
       </p>
       <p>
-        Prices were checked on. Costa can change prices at any time, and your
+        Prices were checked on 15 December 2026. Costa can change prices at any time, and your
         store board is the final word. This is an independent guide and is not
         affiliated with Costa Coffee.
       </p>
