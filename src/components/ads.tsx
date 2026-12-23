@@ -123,20 +123,7 @@ export function AdStickyBottom() {
   );
 }
 
-/** Social bar + popunder scripts, loaded after the page is interactive. */
+/** Social bar + popunder removed at the owner's request (too irritating). */
 export function AdScripts() {
-  return (
-    <>
-      <Script
-        data-cfasync="false"
-        src="https://bauval.org/14/7008ed043b8cc9fa870500309e645bce"
-        strategy="lazyOnload"
-      />
-      <Script
-        data-cfasync="false"
-        src="https://abscloud.org/1/1303d0f3ed73409e3c9dfd4d6fa5d519"
-        strategy="lazyOnload"
-      />
-    </>
-  );
+  return null;
 }
