@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Header, Footer, DisclaimerBanner, JsonLd } from "@/components/ui";
+import {
+  AdTopBanner,
+  AdSideRails,
+  AdFooterBlock,
+  AdStickyBottom,
+  AdScripts,
+} from "@/components/ads";
 import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -35,11 +42,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         <Header />
+        <AdTopBanner />
         <main id="main-content" className="flex-1">
           {children}
         </main>
+        <AdFooterBlock />
         <DisclaimerBanner />
         <Footer />
+        <AdSideRails />
+        <AdStickyBottom />
+        <AdScripts />
       </body>
     </html>
   );
